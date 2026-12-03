@@ -1,195 +1,300 @@
 {
-  "catalog_version": 3,
-  "ads": [],
-  "apps": [
-    {
-      "id": "kr-app",
-      "name": "KR App",
-      "pkg": "com.kero.store",
-      "version": "1.2.0",
-      "versionCode": 3,
-      "size": 116626,
-      "category": "tools",
-      "desc_ar": "متجر تطبيقات كيرو: حمّل وحدّث كل تطبيقاته من مكان واحد. تصميم جديد بألوان نيون، لقطات شاشة لكل تطبيق، وإعلانات داخلية لجديد التطبيقات.",
-      "desc_en": "Kero's app store: download and update all of his apps in one place. New neon look, screenshots for every app, and house ads for what's new.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kr-app-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/KR-App-1.2.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kr-app-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kr-app-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kr-app-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kr-app-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kr-app-shot-5.png"
-      ]
-    },
-    {
-      "id": "kero-wallet",
-      "name": "KERO Wallet",
-      "pkg": "com.kero.pinwallet",
-      "version": "1.0.0",
-      "versionCode": 3,
-      "size": 89492,
-      "category": "tools",
-      "desc_ar": "محفظة لحفظ أرقامك السرية (كروت، بنوك، شرايح، أقفال وأي حاجة تانية) في مكان واحد مشفّر بالرقم السري. أنواع كتير وتقدر تضيف نوع من عندك، ووضع فاتح وداكن. تصدير PDF للي تختاره، ونسخ احتياطي مشفّر بكلمة سر. من غير إنترنت ولا حساب.",
-      "desc_en": "A wallet for your secret numbers (cards, banks, SIMs, locks and more) in one place, encrypted with your PIN. Many categories plus your own, light and dark themes. Export chosen items to PDF and save an encrypted backup. No internet, no account.\nHonest note: not tested on a real phone, PDF export unverified.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-wallet-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/KERO-Wallet-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-wallet-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-wallet-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-wallet-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-wallet-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-wallet-shot-5.png"
-      ]
-    },
-    {
-      "id": "calvex",
-      "name": "Calvex",
-      "pkg": "com.kero.calc",
-      "version": "1.0.0",
-      "versionCode": 9,
-      "size": 1874824,
-      "category": "tools",
-      "desc_ar": "Calvex آلة حاسبة هندسية وعلمية كاملة بتشتغل من غير إنترنت. بتحل المعادلات والأنظمة بالخطوات، وبترسم الدوال 2D و3D، وفيها مصفوفات وإحصاء وتحويل وحدات و49 قانون هندسي جاهز. فيها كمان مساعد أوفلاين بيفهم صيغ محددة، و3 ثيمات.",
-      "desc_en": "Calvex is a full scientific and engineering calculator that works offline. It solves equations and systems with steps, plots 2D and 3D graphs, and includes matrices, statistics, unit conversion and 49 ready engineering formulas. It also has an offline assistant that understands specific phrasings, and 3 themes.\nHonest note: assistant is rule-based, not AI. Results are estimates. Not tested on a real phone.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/calvex-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/Calvex-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/calvex-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/calvex-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/calvex-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/calvex-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/calvex-shot-5.png"
-      ]
-    },
-    {
-      "id": "kero-recorder",
-      "name": "KERO Recorder",
-      "pkg": "com.kero.recorder",
-      "version": "1.0.0",
-      "versionCode": 8,
-      "size": 57307,
-      "category": "video",
-      "desc_ar": "صوّر فيديو والشاشة مقفولة. ابدأ التسجيل وأقفل الموبايل وKERO Recorder يكمل مع إشعار ظاهر وزر إيقاف. اختار الكاميرا الأمامية أو الخلفية، جودة 720p أو 1080p، الصوت تشغيل أو إيقاف، وحدد تأخير للبدء أو إيقاف تلقائي. الفيديوهات بتتحفظ جوه التطبيق مع تصدير وسلة واسترجاع. وضع فاتح وداكن. بدون إنترنت وبدون حساب.",
-      "desc_en": "Record video with the screen off. Start recording, lock your phone, and KERO Recorder keeps going with a visible notification and a Stop button. Front or back camera, 720p or 1080p, sound on or off, start delay or automatic stop. Videos stay in the app with export, trash and restore. Light and dark themes. No internet, no account.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-recorder-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/KERO-Recorder-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-recorder-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-recorder-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-recorder-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-recorder-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-recorder-shot-5.png"
-      ]
-    },
-    {
-      "id": "debt",
-      "name": "Debt",
-      "pkg": "com.kero.debt",
-      "version": "1.0.0",
-      "versionCode": 4,
-      "size": 66424,
-      "category": "finance",
-      "desc_ar": "Debt - للمصاريف: تطبيق عربي أنيق لإدارة مصاريفك الشهرية وراتبك في مكان واحد. تابع ديونك وأقساطك ومواعيد سدادها، ونمّي استثماراتك في الأسهم والذهب والعملات الرقمية. نسخ احتياطي بتشفير اختياري، تذكير تلقائي، ووضع ليلي ونهاري.",
-      "desc_en": "Debt is a clean, Arabic-first personal finance app to track monthly expenses and salary in one place. Manage debts and installments with due-date alerts, and grow investments across stocks, gold and crypto. Optional encrypted backup with reminders, light and dark themes.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/debt-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/Debt-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/debt-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/debt-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/debt-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/debt-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/debt-shot-5.png"
-      ]
-    },
-    {
-      "id": "chrono",
-      "name": "Chrono",
-      "pkg": "app.chrono",
-      "version": "1.0.0",
-      "versionCode": 10,
-      "size": 148602,
-      "category": "tools",
-      "desc_ar": "Chrono تطبيق منبه وساعة احترافي: منبهات ذكية بتحديات وصحيان هادئ، 100 تصميم للساعة، مؤقت وإيقاف وتتبع وقت، تخطيط نوم وأصوات استرخاء، ساعات العالم والتقويم الهجري، ومحفظة وقت ولعبة صحيان. بيشتغل أوفلاين وبالعربي والإنجليزي، فاتح وداكن.",
-      "desc_en": "Chrono is a professional alarm and clock app: smart alarms with wake challenges and gentle wake, 100 clock designs, timer, stopwatch and time tracking, sleep planning and relaxing sounds, world clocks with a Hijri calendar, plus a time wallet and wake game. Works offline in Arabic and English, light and dark.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/chrono-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/Chrono-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/chrono-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/chrono-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/chrono-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/chrono-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/chrono-shot-5.png"
-      ]
-    },
-    {
-      "id": "kero-vault",
-      "name": "KERO Vault",
-      "pkg": "com.kero.vault",
-      "version": "1.0.0",
-      "versionCode": 12,
-      "size": 82721,
-      "category": "tools",
-      "desc_ar": "الخزنة بتحمي صورك وفيديوهاتك ومستنداتك وأي ملفات برقم سري وتشفير كامل على جهازك، من غير إنترنت ومن غير حسابات. معاينات سريعة، عارض صور ومشغل فيديو مدمجين، نسخة احتياطية مشفرة، سلة محذوفات ٣٠ يوم، ورقم سري مزيف للطوارئ.",
-      "desc_en": "KERO Vault locks your photos, videos, documents and any files behind a PIN with full on-device encryption, no internet, no accounts. Fast thumbnails, built-in image viewer and video player, encrypted backups, a 30-day trash, and a decoy PIN for emergencies.\nNote: Vault's signing key was lost, so if the store APK is signed with a different key it will not update over Kero's installed v12.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-vault-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/KERO-Vault-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-vault-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-vault-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-vault-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-vault-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-vault-shot-5.png"
-      ]
-    },
-    {
-      "id": "phone-doctor",
-      "name": "Phone Doctor",
-      "pkg": "com.kerolos.phonedoctor",
-      "version": "1.0.0",
-      "versionCode": 8,
-      "size": 86865,
-      "category": "tools",
-      "desc_ar": "Phone Doctor أداة واحدة لفحص موبايلك: الشاشة واللمس والبطارية والسماعات والمايك والاهتزاز والمستشعرات، مع فحص الهاتف وفحص الحماية وفحص تقديري للتطبيقات المريبة. بيشتغل بدون إنترنت وبدون حسابات، بوضع فاتح وداكن وعربي وإنجليزي. (فحص الفيروسات تقديري وليس مضاد فيروسات كامل.)",
-      "desc_en": "Phone Doctor is one app to check your phone: screen, touch, battery, speakers, mic, vibration and sensors, plus a phone check, a security check and an estimated scan for risky apps. Works offline with no accounts, light and dark, Arabic and English. (The virus scan is heuristic, not a full antivirus.)",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/phone-doctor-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/PhoneDoctor-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/phone-doctor-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/phone-doctor-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/phone-doctor-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/phone-doctor-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/phone-doctor-shot-5.png"
-      ]
-    },
-    {
-      "id": "kero-mirror",
-      "name": "KERO Mirror Premium",
-      "pkg": "com.kero.mirror",
-      "version": "1.0.0",
-      "versionCode": 3,
-      "size": 370480,
-      "category": "beauty",
-      "desc_ar": "مرآة KERO بريميوم تحوّل هاتفك إلى مرآة ذكية بإضاءة: 10 أوضاع لإضاءة الحلقة، تكبير حتى 10x، أدلة للمكياج والحلاقة، والتقاط بضغطة واحدة. احفظ صورك الخاصة في معرض مشفّر محمي برمز PIN، تابع تقدّمك في يوميات الجمال، وقارن قبل وبعد جنبًا إلى جنب. يعمل دون إنترنت بالكامل، بلا حسابات ولا إعلانات.",
-      "desc_en": "KERO Mirror Premium turns your phone into a smart lighted mirror: 10 ring-light modes, zoom up to 10x, makeup and shaving guides, and one-tap capture. Keep private photos in a PIN-locked, encrypted gallery, track progress in the Beauty Diary, and compare before & after side by side. Fully offline, no accounts, no ads.\nAR: مرآة KERO بريميوم تحوّل هاتفك إلى مرآة ذكية بإضاءة: 10 أوضاع لإضاءة الحلقة، تكبير حتى 10x، أدلة للمكياج والحلاقة، والتقاط بضغطة واحدة. احفظ صورك الخاصة في معرض مشفّر محمي برمز PIN، تابع تقدّمك في يوميات الجمال، وقارن قبل وبعد جنبًا إلى جنب. يعمل دون إنترنت بالكامل، بلا حسابات ولا إعلانات.",
-      "icon": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-mirror-icon.png",
-      "apk": "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/KERO-Mirror-1.0.0.apk",
-      "updated": "2026-12-03",
-      "shots": [
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-mirror-shot-1.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-mirror-shot-2.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-mirror-shot-3.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-mirror-shot-4.png",
-        "https:\/\/github.com\/KeroRomany2025\/kr-app-store\/releases\/download\/store-v1\/kero-mirror-shot-5.png"
-      ]
-    }
-  ]
+ "catalog_version": 4,
+ "ads": [],
+ "apps": [
+  {
+   "id": "kr-app",
+   "name": "KR App",
+   "pkg": "com.kero.store",
+   "version": "1.2.1",
+   "versionCode": 4,
+   "size": 116626,
+   "category": "tools",
+   "desc_ar": "متجر تطبيقات كيرو: حمّل وحدّث كل تطبيقاته من مكان واحد. تصميم جديد بألوان نيون، لقطات شاشة لكل تطبيق، وإعلانات داخلية لجديد التطبيقات.",
+   "desc_en": "Kero's app store: download and update all of his apps in one place. New neon look, screenshots for every app, and house ads for what's new.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KR-App-1.2.1.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-wallet",
+   "name": "KERO Wallet",
+   "pkg": "com.kero.pinwallet",
+   "version": "1.0.0",
+   "versionCode": 3,
+   "size": 89492,
+   "category": "tools",
+   "desc_ar": "محفظة لحفظ أرقامك السرية (كروت، بنوك، شرايح، أقفال وأي حاجة تانية) في مكان واحد مشفّر بالرقم السري. أنواع كتير وتقدر تضيف نوع من عندك، ووضع فاتح وداكن. تصدير PDF للي تختاره، ونسخ احتياطي مشفّر بكلمة سر. من غير إنترنت ولا حساب.",
+   "desc_en": "A wallet for your secret numbers (cards, banks, SIMs, locks and more) in one place, encrypted with your PIN. Many categories plus your own, light and dark themes. Export chosen items to PDF and save an encrypted backup. No internet, no account.\nHonest note: not tested on a real phone, PDF export unverified.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Wallet-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-5.png"
+   ]
+  },
+  {
+   "id": "calvex",
+   "name": "Calvex",
+   "pkg": "com.kero.calc",
+   "version": "1.0.0",
+   "versionCode": 9,
+   "size": 1874824,
+   "category": "tools",
+   "desc_ar": "Calvex آلة حاسبة هندسية وعلمية كاملة بتشتغل من غير إنترنت. بتحل المعادلات والأنظمة بالخطوات، وبترسم الدوال 2D و3D، وفيها مصفوفات وإحصاء وتحويل وحدات و49 قانون هندسي جاهز. فيها كمان مساعد أوفلاين بيفهم صيغ محددة، و3 ثيمات.",
+   "desc_en": "Calvex is a full scientific and engineering calculator that works offline. It solves equations and systems with steps, plots 2D and 3D graphs, and includes matrices, statistics, unit conversion and 49 ready engineering formulas. It also has an offline assistant that understands specific phrasings, and 3 themes.\nHonest note: assistant is rule-based, not AI. Results are estimates. Not tested on a real phone.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Calvex-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-recorder",
+   "name": "KERO Recorder",
+   "pkg": "com.kero.recorder",
+   "version": "1.0.0",
+   "versionCode": 8,
+   "size": 57307,
+   "category": "video",
+   "desc_ar": "صوّر فيديو والشاشة مقفولة. ابدأ التسجيل وأقفل الموبايل وKERO Recorder يكمل مع إشعار ظاهر وزر إيقاف. اختار الكاميرا الأمامية أو الخلفية، جودة 720p أو 1080p، الصوت تشغيل أو إيقاف، وحدد تأخير للبدء أو إيقاف تلقائي. الفيديوهات بتتحفظ جوه التطبيق مع تصدير وسلة واسترجاع. وضع فاتح وداكن. بدون إنترنت وبدون حساب.",
+   "desc_en": "Record video with the screen off. Start recording, lock your phone, and KERO Recorder keeps going with a visible notification and a Stop button. Front or back camera, 720p or 1080p, sound on or off, start delay or automatic stop. Videos stay in the app with export, trash and restore. Light and dark themes. No internet, no account.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Recorder-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-5.png"
+   ]
+  },
+  {
+   "id": "debt",
+   "name": "Debt",
+   "pkg": "com.kero.debt",
+   "version": "1.0.0",
+   "versionCode": 4,
+   "size": 66424,
+   "category": "finance",
+   "desc_ar": "Debt - للمصاريف: تطبيق عربي أنيق لإدارة مصاريفك الشهرية وراتبك في مكان واحد. تابع ديونك وأقساطك ومواعيد سدادها، ونمّي استثماراتك في الأسهم والذهب والعملات الرقمية. نسخ احتياطي بتشفير اختياري، تذكير تلقائي، ووضع ليلي ونهاري.",
+   "desc_en": "Debt is a clean, Arabic-first personal finance app to track monthly expenses and salary in one place. Manage debts and installments with due-date alerts, and grow investments across stocks, gold and crypto. Optional encrypted backup with reminders, light and dark themes.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Debt-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-5.png"
+   ]
+  },
+  {
+   "id": "chrono",
+   "name": "Chrono",
+   "pkg": "app.chrono",
+   "version": "1.0.0",
+   "versionCode": 10,
+   "size": 148602,
+   "category": "tools",
+   "desc_ar": "Chrono تطبيق منبه وساعة احترافي: منبهات ذكية بتحديات وصحيان هادئ، 100 تصميم للساعة، مؤقت وإيقاف وتتبع وقت، تخطيط نوم وأصوات استرخاء، ساعات العالم والتقويم الهجري، ومحفظة وقت ولعبة صحيان. بيشتغل أوفلاين وبالعربي والإنجليزي، فاتح وداكن.",
+   "desc_en": "Chrono is a professional alarm and clock app: smart alarms with wake challenges and gentle wake, 100 clock designs, timer, stopwatch and time tracking, sleep planning and relaxing sounds, world clocks with a Hijri calendar, plus a time wallet and wake game. Works offline in Arabic and English, light and dark.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Chrono-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-vault",
+   "name": "KERO Vault",
+   "pkg": "com.kero.vault",
+   "version": "1.0.0",
+   "versionCode": 12,
+   "size": 82721,
+   "category": "tools",
+   "desc_ar": "الخزنة بتحمي صورك وفيديوهاتك ومستنداتك وأي ملفات برقم سري وتشفير كامل على جهازك، من غير إنترنت ومن غير حسابات. معاينات سريعة، عارض صور ومشغل فيديو مدمجين، نسخة احتياطية مشفرة، سلة محذوفات ٣٠ يوم، ورقم سري مزيف للطوارئ.",
+   "desc_en": "KERO Vault locks your photos, videos, documents and any files behind a PIN with full on-device encryption, no internet, no accounts. Fast thumbnails, built-in image viewer and video player, encrypted backups, a 30-day trash, and a decoy PIN for emergencies.\nNote: Vault's signing key was lost, so if the store APK is signed with a different key it will not update over Kero's installed v12.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Vault-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-5.png"
+   ]
+  },
+  {
+   "id": "phone-doctor",
+   "name": "Phone Doctor",
+   "pkg": "com.kerolos.phonedoctor",
+   "version": "1.0.0",
+   "versionCode": 8,
+   "size": 86865,
+   "category": "tools",
+   "desc_ar": "Phone Doctor أداة واحدة لفحص موبايلك: الشاشة واللمس والبطارية والسماعات والمايك والاهتزاز والمستشعرات، مع فحص الهاتف وفحص الحماية وفحص تقديري للتطبيقات المريبة. بيشتغل بدون إنترنت وبدون حسابات، بوضع فاتح وداكن وعربي وإنجليزي. (فحص الفيروسات تقديري وليس مضاد فيروسات كامل.)",
+   "desc_en": "Phone Doctor is one app to check your phone: screen, touch, battery, speakers, mic, vibration and sensors, plus a phone check, a security check and an estimated scan for risky apps. Works offline with no accounts, light and dark, Arabic and English. (The virus scan is heuristic, not a full antivirus.)",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/PhoneDoctor-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-mirror",
+   "name": "KERO Mirror Premium",
+   "pkg": "com.kero.mirror",
+   "version": "1.0.0",
+   "versionCode": 3,
+   "size": 370480,
+   "category": "beauty",
+   "desc_ar": "مرآة KERO بريميوم تحوّل هاتفك إلى مرآة ذكية بإضاءة: 10 أوضاع لإضاءة الحلقة، تكبير حتى 10x، أدلة للمكياج والحلاقة، والتقاط بضغطة واحدة. احفظ صورك الخاصة في معرض مشفّر محمي برمز PIN، تابع تقدّمك في يوميات الجمال، وقارن قبل وبعد جنبًا إلى جنب. يعمل دون إنترنت بالكامل، بلا حسابات ولا إعلانات.",
+   "desc_en": "KERO Mirror Premium turns your phone into a smart lighted mirror: 10 ring-light modes, zoom up to 10x, makeup and shaving guides, and one-tap capture. Keep private photos in a PIN-locked, encrypted gallery, track progress in the Beauty Diary, and compare before & after side by side. Fully offline, no accounts, no ads.\nAR: مرآة KERO بريميوم تحوّل هاتفك إلى مرآة ذكية بإضاءة: 10 أوضاع لإضاءة الحلقة، تكبير حتى 10x، أدلة للمكياج والحلاقة، والتقاط بضغطة واحدة. احفظ صورك الخاصة في معرض مشفّر محمي برمز PIN، تابع تقدّمك في يوميات الجمال، وقارن قبل وبعد جنبًا إلى جنب. يعمل دون إنترنت بالكامل، بلا حسابات ولا إعلانات.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Mirror-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-5.png"
+   ]
+  },
+  {
+   "id": "nots",
+   "name": "Nots",
+   "pkg": "app.nots",
+   "version": "1.0.0",
+   "versionCode": 3,
+   "size": 5243611,
+   "category": "productivity",
+   "desc_ar": "Nots تطبيق ملاحظات سريع وشغال بدون إنترنت بتصميم عصري. نظّم ملاحظاتك بمجلدات ومفضلة، وابحث بالعربي والإنجليزي، واكتب بمحرر متطور، واختار ثيم فاتح أو داكن أو AMOLED مع أكتر من 50 لون. من غير إعلانات ولا حساب.",
+   "desc_en": "Nots is a fast, offline notes app with a clean modern design. Organize with folders and favorites, search in Arabic and English, write with a rich editor, and pick light, dark or AMOLED themes with 50+ accent colors. No ads, no account, no internet needed.\nNote: screenshots are design renders in the app's real colors and text, not phone captures; small visual details differ.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/nots-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Nots-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/nots-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/nots-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/nots-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/nots-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/nots-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-screen-recorder",
+   "name": "KERO Screen Recorder",
+   "pkg": "com.kero.screenrec",
+   "version": "1.0.0",
+   "versionCode": 3,
+   "size": 77851,
+   "category": "tools",
+   "desc_ar": "KERO Screen Recorder بيصوّر شاشتك بالصوت من المايك أو صوت الجهاز أو الاتنين. اختار الجودة 720 أو 1080 أو الأصلية بـ 30 أو 60 إطار، وعد تنازلي، وزر عايم صغير للإيقاف المؤقت والإيقاف. وضع فاتح وداكن، عربي وإنجليزي، بدون إنترنت، والفيديوهات بتفضل على موبايلك مع سلة محذوفات وتصدير.",
+   "desc_en": "KERO Screen Recorder records your screen with sound, using the mic, device audio, or both. Choose 720p, 1080p or native quality at 30 or 60 fps, set a countdown, and keep a small floating button on screen for pause and stop. Light and dark themes, Arabic and English, no internet, and videos stay on your phone with a trash bin and export.\nNote: internal audio capture is blocked by some apps and calls. Screenshots are renders of the real UI, not phone captures.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-screen-recorder-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Screen-Recorder-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-screen-recorder-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-screen-recorder-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-screen-recorder-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-screen-recorder-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-screen-recorder-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-share",
+   "name": "KERO Share",
+   "pkg": "com.kero.share",
+   "version": "1.0.0",
+   "versionCode": 3,
+   "size": 328509,
+   "category": "tools",
+   "desc_ar": "نقل ومشاركة الملفات بين الأجهزة بسرعة وبدون إنترنت أو استهلاك بيانات، عبر الشبكة المحلية أو Wi-Fi Direct. اتصال بمسح QR أو باكتشاف الأجهزة القريبة، وتشفير أثناء النقل، واستكمال تلقائي عند انقطاع الاتصال. شارك مع عدة أجهزة معًا ومع الكمبيوتر من المتصفح، وانقل الصور والفيديو والمستندات والتطبيقات. يدعم العربية والإنجليزية والوضع الليلي والنهاري.",
+   "desc_en": "Send files between devices fast, with no internet or mobile data, over local Wi-Fi or Wi-Fi Direct. Connect by scanning a QR code or finding nearby devices, with encrypted transfers and automatic resume if the connection drops. Share with several devices at once and with a PC from its browser, and move photos, videos, documents and apps. Arabic and English, light and dark mode.\nNote: the PC browser link is plain HTTP (not encrypted). Apps are sent as base APK; split-APK apps may not install. Screenshots are layout renders with sample data, not phone captures.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-share-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Share-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-share-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-share-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-share-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-share-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-share-shot-5.png"
+   ]
+  },
+  {
+   "id": "masar",
+   "name": "Masar - مترو",
+   "pkg": "com.kero.transit",
+   "version": "1.0.0",
+   "versionCode": 7,
+   "size": 2718981,
+   "category": "maps",
+   "desc_ar": "مسار - مترو هو دليل النقل الجماعي في مصر: مترو القاهرة والإسكندرية، المونوريل، قطار العاصمة، القطار السريع والـ BRT بمحطاتها وحالة مشروعاتها وخرايطها الرسمية. خطط رحلتك من أي محطة لأي محطة خطوة بخطوة مع كل محطات الطريق والتبديلات. عربي وإنجليزي، فاتح وداكن، ويعمل بالكامل بدون إنترنت.",
+   "desc_en": "Masar - Metro is Egypt's mass transit guide: Cairo and Alexandria metro, monorail, LRT, high-speed rail and BRT with their stations, project status and official maps. Plan a trip from any station to any station, step by step, with every station and transfer on the way. Arabic and English, light and dark, works fully offline.\nNote: screenshots are renders from the app's real UI code, not phone captures.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/masar-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Masar-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/masar-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/masar-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/masar-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/masar-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/masar-shot-5.png"
+   ]
+  },
+  {
+   "id": "daily-logs",
+   "name": "تسجيل اليوميات",
+   "pkg": "com.me3mar.app",
+   "version": "1.0.0",
+   "versionCode": 20,
+   "size": 95090,
+   "category": "business",
+   "desc_ar": "تسجيل اليوميات بيسهّل شغل المقاولات من موبايلك: سجّل حضور ويوميات عمالك، واحسب الأجور والباقي لكل عامل أول بأول. تابع فلوس المواقع والمقاولين، ونظّم شغلك الخاص \"بره\" في قسم منفصل تمامًا. تقارير PDF جاهزة للطباعة أو الإرسال، نسخة احتياطية تلقائية كل يوم، ووضع داكن — وكله بيشتغل من غير نت.",
+   "desc_en": "Daily Logs puts contracting work in your pocket: record worker attendance and daily logs, and see wages and remaining balances calculated for you. Track site and contractor payments, keep your own outside jobs in a fully separate section, and print or share PDF reports. Automatic daily backup and a dark theme, everything works offline.\nNote: screenshots show the real app UI with sample data in a framed browser view, not phone captures.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/daily-logs-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/DailyLogs-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/daily-logs-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/daily-logs-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/daily-logs-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/daily-logs-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/daily-logs-shot-5.png"
+   ]
+  }
+ ]
 }
