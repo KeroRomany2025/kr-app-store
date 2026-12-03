@@ -1,84 +1,132 @@
 {
- "catalog_version": 2,
+ "catalog_version": 3,
+ "ads": [],
  "apps": [
   {
    "id": "kr-app",
    "name": "KR App",
    "pkg": "com.kero.store",
-   "version": "1.1.0",
-   "versionCode": 2,
-   "size": 108434,
+   "version": "1.2.0",
+   "versionCode": 3,
+   "size": 116626,
    "category": "tools",
-   "desc_ar": "متجر تطبيقات كيرو: حمّل وحدّث كل تطبيقاته من مكان واحد.",
-   "desc_en": "Kero's app store: download and update all of his apps in one place.",
-   "icon": [
-    "data:image/png;base64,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"
-   ],
-   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KR-App-1.1.0.apk",
-   "updated": "2026-12-03"
+   "desc_ar": "متجر تطبيقات كيرو: حمّل وحدّث كل تطبيقاته من مكان واحد. تصميم جديد بألوان نيون، لقطات شاشة لكل تطبيق، وإعلانات داخلية لجديد التطبيقات.",
+   "desc_en": "Kero's app store: download and update all of his apps in one place. New neon look, screenshots for every app, and house ads for what's new.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KR-App-1.2.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kr-app-shot-5.png"
+   ]
   },
   {
-   "id": "kero-share",
-   "name": "KERO Share",
-   "pkg": "com.kero.share",
+   "id": "kero-wallet",
+   "name": "KERO Wallet",
+   "pkg": "com.kero.pinwallet",
    "version": "1.0.0",
    "versionCode": 3,
-   "size": 337000,
+   "size": 89492,
    "category": "tools",
-   "desc_ar": "شارك الملفات بين موبايلاتك ومع الكمبيوتر بسرعة وتشفير كامل: إرسال واستقبال بـQR أو بالأجهزة القريبة، استكمال بعد الانقطاع، سجل ومدير ملفات، ونقل التطبيقات.",
-   "desc_en": "Share files between phones and with your PC, fast and fully encrypted: QR or nearby devices, resume after drops, history and file manager, and app transfer.",
-   "icon": [
-    "data:image/png;base64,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"
-   ],
-   "apk": "",
-   "updated": "2026-12-03"
+   "desc_ar": "محفظة لحفظ أرقامك السرية (كروت، بنوك، شرايح، أقفال وأي حاجة تانية) في مكان واحد مشفّر بالرقم السري. أنواع كتير وتقدر تضيف نوع من عندك، ووضع فاتح وداكن. تصدير PDF للي تختاره، ونسخ احتياطي مشفّر بكلمة سر. من غير إنترنت ولا حساب.",
+   "desc_en": "A wallet for your secret numbers (cards, banks, SIMs, locks and more) in one place, encrypted with your PIN. Many categories plus your own, light and dark themes. Export chosen items to PDF and save an encrypted backup. No internet, no account.\nHonest note: not tested on a real phone, PDF export unverified.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Wallet-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-wallet-shot-5.png"
+   ]
   },
   {
-   "id": "kr-demo",
-   "name": "KR Demo",
-   "pkg": "com.kr.demo",
-   "version": "1.0",
-   "versionCode": 1,
-   "size": 21301,
-   "category": "demo",
-   "desc_ar": "تطبيق تجريبي صغير عشان تجرب التحميل والتثبيت من المتجر بنفسك.",
-   "desc_en": "A tiny demo app so you can try downloading and installing from the store yourself.",
-   "icon": [
-    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAQgklEQVR4nO2da6wdVRXHf3NpKRVEHkKRN4aXYMQIpqgIfEBFaDUGn6gxITHxC4Q3hfhBeQsm0g8kRvkAJEjoFzHK02glEg0QFAJoUR4BWrDQQinQB5Q7fpjee8+5d/Y+s9fs2bPmzFrJDdwz+3/W+u/z22fOmbs6O0Nx5L84KS8/4BJknidLoHGNl2i01iXQZJff5zHTbqgpLL/hxOHpaxMYicbgDxqfXXGvCvZaLWIO9NMHDP4oGqXwz9ZkV7a3GJInzpefmKsFRqLR6qUj8M/WZFfdk5TJZMny5dvf7RVMcjSNVi8dhX8wUi2ExpNMgw/qJrmWRquXMYB/cHx2dbMLobEnHwIf9E6yRKPVy5jBPxhNLYSJJp7U4K+ZQ6IZY/gB8su+7KtWHFFX1RzwQe8kSzRavYw5/LM12TV3R+M22hnA4I+QQ6LpGfwA+aWnRTsbRFkABn+EHBJND+GffijSIqh1KikFH/ROskSj1UuP4Z+tya6VfyQSnwEM/u4CU1ujzEu+TH42EC0Ag7/bwNTSKPWSLztdtAiCF4DBPx7AiDRqvWSQQ35J+CIIWgAG/7gAI9Co9ZINHQtdBPWvAmmdZIlGqxeD3xGZ//kqROUFYJc6I+SQaAx+R7jhzy+ufhaotAAM/gg5JBqD3xGed/7tj1ddBCMXgMEfIYdEY/A7YjT8079WWATh3wG0TrJEo9WLwe+I6vBXDe8CsK7OmjkkGoPfEQL484z8oiXepeFcAAZ/zRwSjcHvCBn80//rWQTVPgJpnWSJRqsXg98R9eAfFaULwP4ZY40cEo3B74h48LvOAv4zgNZJlmi0ejH4HRH5nd+hmbMA7O4NwhwSjcHviGbgzy+cexYoPwNonWSJRqsXg98Rad75p2JoAdhNqwQ5JBqD3xHNwz/7LDB8BtA6yRKNVi8GvyMSvfPP0lS8DGrwR9EY/I5oB34YWAB2o9qA8RKNwe+I9PDnFyydHjXiMqjBH0Vj8DuivXf+qXAvAIM/jsbgd0T78MP2BWCbU1QYL9EY/I5oGf4c8vOLj0FzzwAGfxyNwe+I9uEfjFmXQQ3+KBqD3xG64IfBBWDwx9EY/I7QBz9MLQCDP47G4HeETvgBMtuK1HUsUo5UGrVe9MJPngU2wxn8YeNTadR60Q0/lF4FCkySStMLYAQatV70ww9Vm+EM/rDxqTRqvXQDfhi6ChSYJJWmF8AINGq9dAd+mL4KFJgklaYXwAg0ar10C36ACYM/Uo5UGrVeugc/ufOfRBr8QeNTadR66Sb8ENIL5EukxEzl8RKNwe+I7sIPVXuBfIkUmak0XqIx+B3RbfihSi",
-    "+QL5EyMyPHSzQGvyO6Dz+M6gXyJVJoxjteojH4HTEe8ANMGPwGf5hmfOAnd/UCjRBF0/QCGIFGrZfxgh9C7wyn3EwUjcHviPGDH9pqhusFMAKNWi/jCT+00QzXC2AEGrVexhd+SN0M1wtgBBq1XsYbfkjZDNcLYAQatV7GH35I1QzXC2AEGrVe+gE/eYpmuF4AI9Co9dIf+KHpZrheACPQqPXSL/ihyWa4XgAj0Kj10j/4oalmuF4AI9Co9dJP+KGJZrheACPQqPXSX/ghdjNcL4ARaNR66Tf85DGb4RSYCRqfSqPWi8EPsZrhlJipPD6VRq0Xg38q5tVOpMhMpfFVNV+/DI4+yfMkFWJyEvLJ4r/vvwfb3i1+tm6GrZtg89uwaSNsehM2rocN62DDWli3pjgey8tQGPyDMbwAOm5m5HipRhoTE8AE7ADM3xHYubp243p4+RlY/R947nF4aVWxkAbD4K+tmVkAY2DGO16qaSt23bP4OXIx8H14ZwM88Vd4/C/w4r8NfudzhWnmiRIpNTM28JfFzrvB8UuLn1eeh5W3w1N/g3zAgMEfrAlvhtNqJvoXXs+xtuMjh8CZl8E5N8KhnyweM/hFmrBmOK1mUl3t0RaLDoKzroKvnQ0LPlAywOAfpam/S6REo3WSfRrN8elT4dwbYZ+DBx40+Kto6u0SKdFonWSfpgux297wo5/D4cdi8FfXyHeJlGi0TrJP06VYsBB+8BM45uTy4117XRqGH6S7REo0WifZp+liTEzAN8+DoxYPP9611yUB/OBrhtNqxuAfHRM7wJnL4IAjit+79rokgp88K2mF8Al8ibo2yVJNlbhzOTx679wcO8yD+Qtgp53hg3vC7vsUlzQPOBIO/FgBbqyYNx++uwyWnwOb3pp7XOvrkhB+COkF8iUy+KvleH9b8bP5HXjj1eIvuo+vLI4tWAhHfRaOOxUOPjpO/t32gm+cC7dc4a9r6Jjr8fGDH6reGMuXyOCPk2PrZvjHn+FXF8OvLyl6gGLEUYvhqONH1+WrbUzhhyo3xvIlMvjDompdzz8Jv7wA7r+FoVYHaSz9IczbUe/r0hL8MOrGWL5EBn9YhNY1OQkrV8CtPy1aqOvEHovg2FPCaxtz+MHXC+RL1Av4I14dqlPXqkfgtmvmtkKHxue/CllJrh7DT+7qBRohChov0bQNf8xLozHqWvUw/Om2enXstR8c/il/ntC66mgUwA+xmuEM/rAcvjwuzcoVsObZevUcc8LoPG3PcWLG6jfDGfxhOXx5fB/HJnO466Z6NR19fPG3CIN/Ouo1wxn8YTl8eXzwTx177glY84y8roW7wH6HRqpLoFEGP9RphjP4w6MO/FPxyP31ajjoyJL8/YQfpM1wBn94xIAf4F8P1avjoC",
-    "Nm5e8v/CBphusL/DH/NhALfoA318P6V+S17LV/jboEGsXwk7vuDKegsMY1XYR/6vHV/5XXs8ciYV0CjXL4YRx2iZRougw/wLqX5TUtWAgLdw2si7GEH7q+S6RE03X4ATa8JqtpKhaW3KCr7TluibHu7hIp0aSC39VGEQN+gC2bSh4MiB0XjM4xfWx84Yeu7hIp0SSDPzRHIPwA726tV8v8gQXQ9hy3zFj3domUaMYJ/jwrb2qTRNtzrICxbu0SKdHEfmFCIzb8MPwOLol3t+qe44SMdWeXSIlmHOGHoqWhTvg+QrU9x4kZ68YukRLNuMIPsNuHZTVNxTsbq+WZftzxPB2HH7qwS6REM87wQ9HbL40tm8qvIrU9xy0xpnuXSImmbfidEQl+gP0Pk5fx+trqecYcftC8S6RE0wf491gEu+8tL2Xt6mp5egA/udZdIiWaVJMcHBHhh+FbnEjihVWj8/QEftC4S6RE0xf4c2DxF+uV9MLT/jw9gh9iNMMZ/I5oAP4jj4NFB8pLeuctWP2swT8Q9ZrhDH5HNAD/xA6w5Kx6ZT31ELzvuL1KD+GHOs1wBr8gv+vxCl5O/R4sOqBGUcBjD/pzzHl8vOEHaTOcwR8edbwccwKcfEa9/K+ugacfi1tXk5pEvLS7S6REk2ySPcdCo46XT3wOvnNB/Qa4B37HnPuM9hx+8rLbo0uSpNK0PcmSqPOZ/5Rvwynfqg//62vhkZVx6mpak5iXkv0BDP5oIfVy2DHFF959Pxqnjt/eNHyDXYN/OoYXgMHvORgYoXXttDN8/DOw+Evl9+6RxlMPFz/SulJpWuJlZgEY/J6DkWJifrF10cJd4EN7wh77wL6HFMAfeETcLZIANqyD25fP/G7wz4l5oiSpNG1PsjTOOLv4aTO2vQe3XAeb3i5+N/hLI80ukRJN25Pc5Zh8H269fqDtwTGu5/CTh94Yy5dIgZmg8VKN9pichN/cAE9uv4Wiwe/VNLtLpESjdZK7EFs2wa3Xwap/Fr8b/CM1s64CuZ+rC2YqjZdqtMfra+GmK+F/Lxa/G/yVNANXgdzP1RUzI8dLNZojz+Hv98Lvb4atW7Y/5hpr8M+OeV6BL5FCM97xUo3mWPM83HkTPPvkzGMGf5BmnsHvEii+OvTSM/DHFTNfdKfC4A/OUd4LNEIUTaN1kjXCv/ENePxBePQBeLHk9ugGvyhHe81wWifZ949ZUsab62D1c8W1/GefKP7r2irY4BfnaKcZTuskx4Y/zyGfLP4wtW1b8dfZ97bC1s2wZTNsfru4SdXbb8LG14vWhfVr4bU1xZg6Xgz+SuOz/PIvzDzUcTP1NB74u+bF4K88Xr5LpESjdZIN/ngarV4c42W7REo0WifZ4I+n0erFU1eaZjitk2zwx9",
-    "No9TKiruab4bROssEfT6PVS4W6qt8YS5JI6yQb/PE0Wr1UrKvajbEkibROssEfT6PVS0Bdo2+MJUmkdZIN/ngarV4C6/LfGEuSSOskG/zxNFq9COpy3xhLkkjrJBv88TRavQjr8uwP0D0z5WHwR9No9VKjrrBtUpWbmRsGfzSNVi8166q+TWoHzAyHwR9No9VLhLqqbZPaETMzYfBH02j1EqkueTOcQjNFGPzRNFq9RKxL1gyn1IzB3wMvUXmRNMOpNWPwR9No9RIZfvLQZji1Zgz+aBqtXhqAH2LsEinRGPxh41NptHppCH6ou0ukRGPwh41PpdHqpUH4oc4ukRKNwR82PpVGq5eG4QfpLpESjcEfNj6VRquXBPCDZJdIXyKDP06OVBqtXhLBTx7aC+RLZPDHyZFKo9VLQvghpBfIl8jgj5MjlUarl8TwQ9VeIF8igz9OjlQarV5agB+q9AL5Ehn8cXKk0mj10hL8MKoXyJfI4I+TI5VGq5cW4QeYyC6/z+3G4I+jMfjDxifSZDevyDz/JDJOEpnG4I+m0eqlZfinxsdphjP4w8an0mj1ogR+iNEMZ/CHjU+l0epFEfxQtxnO4A8bn0qj1Ysy+GFgM6z8x6eWywz+ODlSabR6UQZ/dssdGfjuC5SqMIM/nkarF2XwD0a8G2OJNAZ/NI1WL4rhh4EFkF1578xIgz9OjlQarV6Uwj/18Qdi3BhLpDH4o2m0elEK/+yod2Mskcbgj6bR6kUz/LM0Qwsgu+qeuUqDP2x8Ko1WL8rhz269Y2jAiKtAEQsz+ONptHpRDn9ZzFkA02cBgz9sfCqNVi8dgH/2uz+E9gJJCjP442m0eukA/K4oXQDZ1SXfBXyJDP7mNVq9dAT+snd/GPUdoEoig795jVYvHYHfF84FMHQWMPjb02j10iH4Xe/+MNAM53yuS08rL8Hgb16j1cuYwA8hH4E8SQbSGfyxNFq9dAj+KjFyAWTX3D2c0eBvXqPVS8fgH/XuDxXPANOLwOBvXqPVyxjCDxW+AwzlWVb2fcDgj6bR6mVM4Qfpd4CZVAZ/LI1WLx2DPzSCFkB27eD3AYM/mkarlw7CH/LuD4IzQLEIDP5oGq1eegA/BH4HGKrhktPnltG1F8bgDxufSpMIfqjxHSD72V3VLo9qfWEM/rDxqTQJ4YcaZ4DByC8uORuA3hfG4A8bn0rT4NUeV9S8CrS9kOvumluI1hfG4A8bn0rTAvwQaQHArEWg9YUx+MPGp9K0BD9E+gg0O/KLljg+ErkE+iY5ukarlw7BHxP8qYh2BhiM7Po/lHwkcgxWNsmNaLR66Tn80NAZYDDyi5bkYwOMRKPVS0fgbwr86edv8skHI79w1sciRZPcmEarlw7A3zT4U5FsAUxFfuGSXM",
-    "skN6rR6kU5/KnAn4rkC2Aw8guWzkyTVmAkGq1elMI/eK/O1NHqAhiM/Pyl5dNm8MfRKIO/TegHQ0URrsjP+0qcy6mpNAZ/aWQ3r1DL2f8BJzYUSORrOTgAAAAASUVORK5CYII="
-   ],
-   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KR-Demo-1.0.apk",
-   "updated": "2026-12-03"
-  },
-  {
-   "id": "phone-doctor",
-   "name": "Phone Doctor",
-   "pkg": "com.kero.phonedoctor",
+   "id": "calvex",
+   "name": "Calvex",
+   "pkg": "com.kero.calc",
    "version": "1.0.0",
-   "versionCode": 1,
-   "size": 0,
+   "versionCode": 9,
+   "size": 1874824,
    "category": "tools",
-   "desc_ar": "يفحص حالة موبايلك ويطمّنك عليه.",
-   "desc_en": "Checks your phone's health and keeps you posted.",
-   "icon": [
-    "data:image/png;base64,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"
-   ],
-   "apk": "",
-   "updated": "2026-12-03"
+   "desc_ar": "Calvex آلة حاسبة هندسية وعلمية كاملة بتشتغل من غير إنترنت. بتحل المعادلات والأنظمة بالخطوات، وبترسم الدوال 2D و3D، وفيها مصفوفات وإحصاء وتحويل وحدات و49 قانون هندسي جاهز. فيها كمان مساعد أوفلاين بيفهم صيغ محددة، و3 ثيمات.",
+   "desc_en": "Calvex is a full scientific and engineering calculator that works offline. It solves equations and systems with steps, plots 2D and 3D graphs, and includes matrices, statistics, unit conversion and 49 ready engineering formulas. It also has an offline assistant that understands specific phrasings, and 3 themes.\nHonest note: assistant is rule-based, not AI. Results are estimates. Not tested on a real phone.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Calvex-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/calvex-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-recorder",
+   "name": "KERO Recorder",
+   "pkg": "com.kero.recorder",
+   "version": "1.0.0",
+   "versionCode": 8,
+   "size": 57307,
+   "category": "video",
+   "desc_ar": "صوّر فيديو والشاشة مقفولة. ابدأ التسجيل وأقفل الموبايل وKERO Recorder يكمل مع إشعار ظاهر وزر إيقاف. اختار الكاميرا الأمامية أو الخلفية، جودة 720p أو 1080p، الصوت تشغيل أو إيقاف، وحدد تأخير للبدء أو إيقاف تلقائي. الفيديوهات بتتحفظ جوه التطبيق مع تصدير وسلة واسترجاع. وضع فاتح وداكن. بدون إنترنت وبدون حساب.",
+   "desc_en": "Record video with the screen off. Start recording, lock your phone, and KERO Recorder keeps going with a visible notification and a Stop button. Front or back camera, 720p or 1080p, sound on or off, start delay or automatic stop. Videos stay in the app with export, trash and restore. Light and dark themes. No internet, no account.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Recorder-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-recorder-shot-5.png"
+   ]
+  },
+  {
+   "id": "debt",
+   "name": "Debt",
+   "pkg": "com.kero.debt",
+   "version": "1.0.0",
+   "versionCode": 4,
+   "size": 66424,
+   "category": "finance",
+   "desc_ar": "Debt - للمصاريف: تطبيق عربي أنيق لإدارة مصاريفك الشهرية وراتبك في مكان واحد. تابع ديونك وأقساطك ومواعيد سدادها، ونمّي استثماراتك في الأسهم والذهب والعملات الرقمية. نسخ احتياطي بتشفير اختياري، تذكير تلقائي، ووضع ليلي ونهاري.",
+   "desc_en": "Debt is a clean, Arabic-first personal finance app to track monthly expenses and salary in one place. Manage debts and installments with due-date alerts, and grow investments across stocks, gold and crypto. Optional encrypted backup with reminders, light and dark themes.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Debt-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/debt-shot-5.png"
+   ]
+  },
+  {
+   "id": "chrono",
+   "name": "Chrono",
+   "pkg": "app.chrono",
+   "version": "1.0.0",
+   "versionCode": 10,
+   "size": 148602,
+   "category": "tools",
+   "desc_ar": "Chrono تطبيق منبه وساعة احترافي: منبهات ذكية بتحديات وصحيان هادئ، 100 تصميم للساعة، مؤقت وإيقاف وتتبع وقت، تخطيط نوم وأصوات استرخاء، ساعات العالم والتقويم الهجري، ومحفظة وقت ولعبة صحيان. بيشتغل أوفلاين وبالعربي والإنجليزي، فاتح وداكن.",
+   "desc_en": "Chrono is a professional alarm and clock app: smart alarms with wake challenges and gentle wake, 100 clock designs, timer, stopwatch and time tracking, sleep planning and relaxing sounds, world clocks with a Hijri calendar, plus a time wallet and wake game. Works offline in Arabic and English, light and dark.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/Chrono-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/chrono-shot-5.png"
+   ]
   },
   {
    "id": "kero-vault",
@@ -86,18 +134,62 @@
    "pkg": "com.kero.vault",
    "version": "1.0.0",
    "versionCode": 12,
-   "size": 0,
+   "size": 82721,
    "category": "tools",
-   "desc_ar": "خزنة آمنة لملفاتك وأسرارك.",
-   "desc_en": "A secure vault for your files and secrets.",
-   "icon": [
-    "data:image/png;base64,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"
-   ],
-   "apk": "",
-   "updated": "2026-12-03"
+   "desc_ar": "الخزنة بتحمي صورك وفيديوهاتك ومستنداتك وأي ملفات برقم سري وتشفير كامل على جهازك، من غير إنترنت ومن غير حسابات. معاينات سريعة، عارض صور ومشغل فيديو مدمجين، نسخة احتياطية مشفرة، سلة محذوفات ٣٠ يوم، ورقم سري مزيف للطوارئ.",
+   "desc_en": "KERO Vault locks your photos, videos, documents and any files behind a PIN with full on-device encryption, no internet, no accounts. Fast thumbnails, built-in image viewer and video player, encrypted backups, a 30-day trash, and a decoy PIN for emergencies.\nNote: Vault's signing key was lost, so if the store APK is signed with a different key it will not update over Kero's installed v12.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Vault-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-vault-shot-5.png"
+   ]
+  },
+  {
+   "id": "phone-doctor",
+   "name": "Phone Doctor",
+   "pkg": "com.kerolos.phonedoctor",
+   "version": "1.0.0",
+   "versionCode": 8,
+   "size": 86865,
+   "category": "tools",
+   "desc_ar": "Phone Doctor أداة واحدة لفحص موبايلك: الشاشة واللمس والبطارية والسماعات والمايك والاهتزاز والمستشعرات، مع فحص الهاتف وفحص الحماية وفحص تقديري للتطبيقات المريبة. بيشتغل بدون إنترنت وبدون حسابات، بوضع فاتح وداكن وعربي وإنجليزي. (فحص الفيروسات تقديري وليس مضاد فيروسات كامل.)",
+   "desc_en": "Phone Doctor is one app to check your phone: screen, touch, battery, speakers, mic, vibration and sensors, plus a phone check, a security check and an estimated scan for risky apps. Works offline with no accounts, light and dark, Arabic and English. (The virus scan is heuristic, not a full antivirus.)",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/PhoneDoctor-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/phone-doctor-shot-5.png"
+   ]
+  },
+  {
+   "id": "kero-mirror",
+   "name": "KERO Mirror Premium",
+   "pkg": "com.kero.mirror",
+   "version": "1.0.0",
+   "versionCode": 3,
+   "size": 370480,
+   "category": "beauty",
+   "desc_ar": "مرآة KERO بريميوم تحوّل هاتفك إلى مرآة ذكية بإضاءة: 10 أوضاع لإضاءة الحلقة، تكبير حتى 10x، أدلة للمكياج والحلاقة، والتقاط بضغطة واحدة. احفظ صورك الخاصة في معرض مشفّر محمي برمز PIN، تابع تقدّمك في يوميات الجمال، وقارن قبل وبعد جنبًا إلى جنب. يعمل دون إنترنت بالكامل، بلا حسابات ولا إعلانات.",
+   "desc_en": "KERO Mirror Premium turns your phone into a smart lighted mirror: 10 ring-light modes, zoom up to 10x, makeup and shaving guides, and one-tap capture. Keep private photos in a PIN-locked, encrypted gallery, track progress in the Beauty Diary, and compare before & after side by side. Fully offline, no accounts, no ads.\nAR: مرآة KERO بريميوم تحوّل هاتفك إلى مرآة ذكية بإضاءة: 10 أوضاع لإضاءة الحلقة، تكبير حتى 10x، أدلة للمكياج والحلاقة، والتقاط بضغطة واحدة. احفظ صورك الخاصة في معرض مشفّر محمي برمز PIN، تابع تقدّمك في يوميات الجمال، وقارن قبل وبعد جنبًا إلى جنب. يعمل دون إنترنت بالكامل، بلا حسابات ولا إعلانات.",
+   "icon": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-icon.png",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KERO-Mirror-1.0.0.apk",
+   "updated": "2026-12-03",
+   "shots": [
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-1.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-2.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-3.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-4.png",
+    "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/kero-mirror-shot-5.png"
+   ]
   }
  ]
 }
