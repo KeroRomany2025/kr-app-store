@@ -5,8 +5,8 @@
    "id": "kr-app",
    "name": "KR App",
    "pkg": "com.kero.store",
-   "version": "1.0.0",
-   "versionCode": 1,
+   "version": "1.1.0",
+   "versionCode": 2,
    "size": 108434,
    "category": "tools",
    "desc_ar": "متجر تطبيقات كيرو: حمّل وحدّث كل تطبيقاته من مكان واحد.",
@@ -18,7 +18,7 @@
     "esgntvylcX4COfgKnn2vftpPwAfXtgwy3u9af2BO8J4j2qID9Yrg490OUPs2k13H1DvvoAM+fD6edb9O2w/CF/cmPzjI5tRo2DyTOopPyQdTu0hLVR/iKF2fxDuOtf89f68EVwRs++uk0pifzhz5if75Vmag+Nm+aqJD9krA492OQP+2y5C/4jttanSz74x/CBCxJAmeTvz9MPwP8+59bvkPFw3PTqyV/DxzToAJM/zIN3ww++Re5BMGNOMBAaKXhf4n3iadW3Xof/zDElPG1O6+JllR/yToMOUPnDPHIfrPknIkueu2R6T3BKZLsvuffVUZinNsDLu91aHjoBJk6T90xL0fJDnmnQAS5/yB5dC6v/nsiXXrjktPPhzPnllR+CfcxzFJgaOwqUXX5wnQYdJPKHeWwd3PGN/INg6nkw8xKLbfIcye//iZ/AKy+69TnsKHj3++U9E3kb5KfuMg06yOQP8/gGWPV191sHwpz6h3DWJ+375o3099+3FzZ/z73ftDnVkR+k06Alkd+LLA778uQmWPV3+QfByWfDLONmsrLIH+aJtfDqr916jv09ODrr89Np29RG+UEyDTrI5Q/z1Gb47vXBNyzmyXvPgrMvJfKhc5/J87fZuwe23OHee9ocWc8Gb7P89tOgA0l+Yd0k9vRW6P0q7H07AQpy0kz46GX+B4GPv81j98LrL7n1HzcR3nWSXc8G74D8YDMNqvInZsdDsPJvYE/OQTDlw3DO5VgvP5IVX3+bPW/nPApckN2zwTskP2RNg6r8qXznI7DyWtjzVr7tOPGDcO4VZH7WNk/E+1qHbXf3fweYQ46YBEdOsdimDsoPadOgKr8Vf3YbrFgefNdunhw/A/7oyuAjlr7jIj8E+7T1++59pyXdBmL27bD8ALUvzg2uc1ZNfutfhOeVKNKEcXquhHkWJm1fvNeN8xLID0nToCq/jKv81qzBSyI/xKdBVX4ZV/mtWYOXSP4asZXhfG2Uyp+/r8ovqGtGuC+NleF8bZTKn7+vyi+oa8ZhX7pUfiFX+a1Zg5dUfihqVQgzKr+cqfzZdc3k2Bf/q0KYUfnlTOXPrmsm5774XRXCjMovZyp/dl0zHvbF36oQZlR+OVP5s+ua8bAv4GtVCDMqv5yp/Nl1zXiSv4bvxXFVfjlT+bPrmvEoP/hcHFfllzOVP7uuGc/yg69pUJVfzlT+7LpmCpAffEyDqvxypvJn1zVTkPyQdxpU5ZczlT+7rpkC5Yc806Aqv5yp/Nl1zRQsP7hOg6r8cqbyZ9c10wb5a7hMg6r8cqbyZ9c10yb5qUunQVV+OVP5s+uaaaP8IJkGVfnlTOXPrmumzfKD7TSoyi9nKn92XTMdkB9spkFVfjlT+bPrmumQ/JA1Daryy5nKn13XTA",
     "flh7RpUJVfzlT+7LpmOix/jVbToCq/nKn82XXNlEB+SBoAKr+cqfzZdc2URH6IDwCVX85U/uy6ZkokPyQsjKXyC5jKn13XTMnkh9jCWCq/gKn82XXNlFD+xuOL5tTrKr+AqfzZdc2UVP5Pr67VilkVIs5VfhlT+UXcdV8g5W5Qq6Y2XOWXMZVfxPPID75XhYhzlV/GVH4RzyN/yP2tChHnKr+Mqfwi7kN+6B8AX1m57zsKVf4YU/mz65qpiPyXrg6c97I4boSr/DKm8ou4r1f+MLkXx41wlV/GVH4R9y0/GAPgyyuTv69c5fdY14zKL+I+5Q9PfyDHNGiEq/wypvKLeBGv/GGcpkEjXOWXMZVfxIuUH2IDIDwNUvk91jWj8ot4EfKbpz8gXBw3wlV+GVP5RbzoV/4wTQPg6hZvhiOFVX4ZU/lFvCj546/+kPEmOLGwyi9jKr+IFyV/K5Y4AOJHAZXfkan8Il6k/J9KePUHiyOAyu/IVH4Rb/crvxVfPKcebJLKL2Mqv4gXLX+rV3+b+iyeXW/aNJU/han8It5J+UHwJljSVMRVfmvW4Cp/rm0ykzkAFvV6vlXajMpvzRpc5bfepqxXf5tejSxJOBWyLaLy52MNrvJ7lR8Ep0ALe3PeLWpG5bdmDa7ye5cfHN4DtGpqzVV+a9bgKr+3c/54RANgoeX7gZZc5bdmDa7yi7ZJ8upv0zsxS1PeD7QsqvJbswZX+QuVHxxPga5q8X4AVP68rMFV/sLlhxzvAZIGgcqfjzW4yt8W+W22wypLZ7dYW1Tlt2YNrvJbb1Me8W23xTrL4u8LVH5r1uAqf1vlh5zToGa+ZJ4SqfzWrMFV/rbLn9XTOct60pdbz2qs8nuqa2YAyO9TfJu+uXJNj9utEyq/p7pmVH6n3l4SHwgqv8FV/sy6RYlv099rrsk4LVL5PdU1U2H5kz7AXkTaNgDCLE84NVL5PdU1U1H52yV+1na0Jcttjwoqf3ZdMxWTv93Sm+noADBzbav3Cip/dl0zFZG/k9KbKcVGtMp1H0+eSVL5W/CSyv/pksielP8Hha6RtXzO69sAAAAASUVORK5CYII="
    ],
-   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KR-App-1.0.0.apk",
+   "apk": "https://github.com/KeroRomany2025/kr-app-store/releases/download/store-v1/KR-App-1.1.0.apk",
    "updated": "2026-12-03"
   },
   {
